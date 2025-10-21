@@ -1,0 +1,28 @@
+const productionPlanHeaders = [
+  { label: 'Variety Name', key: 'product.name', width: 25 },
+  { label: 'Crop', key: 'product.crop.name', width: 25 },
+  { label: 'Year', key: 'year.name', width: 15 },
+  { label: 'Current Year rabi sales Plan', key: 'sp_cur_rabi', width: 15 },
+  { label: 'Next Year Kharif sales Plan', key: 'sp_next_kharif', width: 15 },
+  { label: 'Buffer', key: '', width: 15 },
+  { label: 'Certification', key: '', width: 15 },
+  { label: 'Inventory In Hand', key: '', width: 15 },
+  { label: 'Kharif- current year Production', key: '', width: 15 },
+  { label: 'Kharif- current rabi Production', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+  { label: '', key: '', width: 15 },
+];
+
+module.exports = { productionPlanHeaders };

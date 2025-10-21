@@ -1,0 +1,8 @@
+node_modules
+.git
+.vscode
+.env
+.env.local
+.env.dev
+logs
+package-lock.json

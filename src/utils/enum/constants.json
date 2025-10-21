@@ -1,0 +1,122 @@
+{
+  "enums": {
+    "designation": {
+      "SR": "Senior",
+      "JR": "Junior"
+    },
+    "seedType": {
+      "PS": "PS",
+      "CS": "CS"
+    },
+    "season": {
+      "RABI": "Rabi",
+      "KHARIF": "Kharif"
+    },
+    "accessType": {
+      "WEB": "web",
+      "MOBILE": "mobile"
+    },
+    "modules": {
+      "PROD_PLAN": "PROD PLAN",
+      "LOC_ALLOTMENT": "LOC ALLOTMENT",
+      "ORG_SELECTION": "ORG SELECTION",
+      "GROWER_PREPARATION": "GROWER PREPARATION",
+      "PROD_MONITORING": "PROD MONITORING"
+    },
+    "status": {
+      "ACTIVE": "ACTIVE",
+      "INACTIVE": "INACTIVE"
+    },
+    "checkValue": {
+      "SHORTFALL": "Shortfall",
+      "EXCESS": "Excess",
+      "OPTIMAL": "Optimal"
+    },
+    "useForApp": {
+      "CRM": "CRM",
+      "PROD": "PROD"
+    },
+    "cropCategory": {
+      "VSP": "VSP",
+      "HSP": "HSP",
+      "WHEAT": "Wheat",
+      "MUSTARD": "Mustard",
+      "VEGETABLE": "Vegetable"
+    },
+    "cropTypes": {
+      "FC": "FC",
+      "VEG": "VEG"
+    },
+    "cropType": {
+      "FC": "FC",
+      "VEGETABLE": "Vegetables"
+    },
+    "parentType": {
+      "FEMALE": "Female",
+      "MALE": "Male"
+    },
+    "activityType": {
+      "PSA": "PSA",
+      "PDA": "PDA"
+    },
+    "crmModules": {
+      "FC_ACTIVITY": "FC Activity",
+      "VEG_ACTIVITY": "Vegetable Activity"
+    },
+    "activityPlanningStatus": {
+      "IN_PROGRESS": "In Progress",
+      "PENDING": "Pending",
+      "REJECTED": "Rejected",
+      "APPROVED": "Approved"
+    },
+    "monitoringStages": {
+      "SOWING": "sowing",
+      "NURSERY": "nursery",
+      "TP": "tp",
+      "ISOLATION": "isolation",
+      "VEGETATIVE": "vegetative",
+      "PRE_FLOWERING": "pre_flowering",
+      "FLOWERING_VISIT": "flowering_visit",
+      "POLLINATION": "pollination",
+      "FINAL_ROUGING": "final_rouging",
+      "CANCELLED": "cancelled",
+      "SAMPLE_CHECK": "sample_check"
+    },
+    "monitoringStatus": {
+      "GOOD": "Good",
+      "AVERAGE": "Average",
+      "POOR": "Poor"
+    },
+    "monitoringCancelArea": {
+      "FULL": "Full",
+      "PARTIAL": "Partial"
+    },
+    "cropQAStatus": {
+      "NC": "NC",
+      "C": "C"
+    },
+    "NCStatus": {
+      "OPEN": "Open",
+      "CLOSED": "Closed"
+    },
+    "monitoringAction": {
+      "PENDING": "Pending",
+      "ACCEPTED": "Accepted",
+      "REJECTED": "Rejected"
+    },
+    "attendanceStatuses": {
+      "PRESENT": "PRESENT",
+      "ABSENT": "ABSENT",
+      "HALF_DAY": "HALF_DAY",
+      "HOLIDAY": "HOLIDAY",
+      "WEEK_OFF": "WEEK_OFF"
+    },
+    "department": {
+      "PRODUCTION": "Production",
+      "CRM": "CRM",
+      "PD-VG": "PD-VG",
+      "R&D": "R&D",
+      "PD-FC": "PD-FC"
+    }
+  }
+}
